@@ -1,4 +1,3 @@
-package Members;
 import javax.swing.*;
 
 public interface MemberStatus {

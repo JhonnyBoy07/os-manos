@@ -1,7 +1,6 @@
-package Members;
 import javax.swing.*;
 
-public class Cego implements MemberStatus{
+public class Cego implements MemberStatus {
 	private String name;
 	private String tittle;
 	private ImageIcon image;

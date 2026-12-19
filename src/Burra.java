@@ -1,4 +1,3 @@
-package Members;
 import javax.swing.*;
 
 public class Burra implements MemberStatus {

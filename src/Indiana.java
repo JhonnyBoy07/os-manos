@@ -1,7 +1,6 @@
-package Members;
 import javax.swing.*;
 
-public class Indiana implements MemberStatus{
+public class Indiana implements MemberStatus {
 	private String name;
 	private String tittle;
 	private ImageIcon image;

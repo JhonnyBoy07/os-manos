@@ -1,9 +1,7 @@
-package Members;
-
 import javax.swing.*;
 import java.awt.*;
 
-public class Gordo implements MemberStatus{
+public class Gordo implements MemberStatus {
 	private String name;
 	private String tittle;
 	private ImageIcon image;

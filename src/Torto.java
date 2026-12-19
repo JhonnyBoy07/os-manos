@@ -1,8 +1,6 @@
-package Members;
-
 import javax.swing.*;
 
-public class Torto implements MemberStatus{
+public class Torto implements MemberStatus {
 	private String name;
 	private String tittle;
 	private ImageIcon image;

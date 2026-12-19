@@ -1,23 +1,25 @@
-package Members;
 import javax.swing.*;
 import java.awt.*;
 
 public class Members extends JFrame{
 	
 	public Members(){
-		JFrame f = new JFrame();
-		f.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+		Frame f = new Frame();
+		f.setDefaultCloseOperation(JFrame.HIDE_ON_CLOSE);
 		
-		JButton members = new JButton();
-		members.setBounds(280, 300, 400, 150);
-		members.addActionListener(e -> new Members());
-		members.setText("Os manos");
-		f.buttonProperties(members);
+		JButton t = new JButton();
+		t.setBounds(280, 300, 400, 150);
+		t.addActionListener(e -> torto());
+		t.setText("Torto");
+		f.buttonProperties(t);
 		
-	
-	
+
 	}
 
+	private void torto(){
+		Frame f = new Frame();
+		
+	}
 
 
 }

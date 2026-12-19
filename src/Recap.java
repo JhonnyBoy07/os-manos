@@ -1,6 +1,3 @@
-import Members.Members;
-import Trophies.Trophies;
-
 import javax.swing.*;
 
 public class Recap extends JFrame {
